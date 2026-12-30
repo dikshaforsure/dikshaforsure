@@ -10,7 +10,7 @@
 
 ---
 
-## 👩‍💻 About Me
+## 👩‍💻 About Me | Portfolio website - https://dikshaa.me
 
 I'm a **Final-year Computer Science & Engineering student** and aspiring **Software Engineer** who enjoys turning ideas into real-world products.
 
